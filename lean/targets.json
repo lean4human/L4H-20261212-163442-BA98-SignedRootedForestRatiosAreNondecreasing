@@ -24,6 +24,30 @@
           "value": "问题考察有符号有根森林计数的增长比值是否从起始项起就单调。由原文的双射，这些计数也枚举有根三角仙人掌图。"
         }
       },
+      "review": {
+        "boundary_cases": "The first ratio uses counts at sizes two and one. Equal indices, isolated roots and leaf flips are included. Each root stores a fixed value for its absent parent edge.",
+        "correspondence": {
+          "conclusion": "For every ordered pair of integer sizes beginning at two, the consecutive forest count ratio at the earlier size is at most the ratio at the later size.",
+          "correspondence": "Paths to the chosen root in each component determine the parent map. The fixed point, sign, relabeling and flip conditions realize the quotient, and the natural index is two less than the source index.",
+          "definitions": "Pages three and four define signed rooted forests, sign-preserving rooted isomorphisms and simultaneous flips at one parent. Page six defines the forest count as the number of equivalence classes.",
+          "hypotheses": "At each positive size there are finitely many signed parent maps, and the forest of isolated roots gives a positive count. The ratios start at a numerator size of two and therefore have positive denominators.",
+          "reviewer": "site-review-vBHrkT3v6UE_vh3n8BgNkiBBF8SliX8XWguwCxKG1sI",
+          "scope": "The entire forest ratio sequence is compared. The global upper bound and global tree monotonicity are independent clauses. The eventual increase theorem addresses a tail of the forest sequence.",
+          "source_statement": "Question Four point Five on page seven of the first arXiv version asks whether the consecutive forest and connected-tree count ratios are increasing and bounded above by four. This target covers the forest monotonicity clause under the weak reading of increasing."
+        },
+        "dependencies": "The target imports Mathlib and defines the forest data, generating moves, quotient count and ratios locally. The later citations establish eventual increase or answer other clauses.",
+        "domains": "The objects are all finite signed rooted forests at each positive size, including disconnected forests. The ratios are rational and the natural indices cover all original integer indices from two onward.",
+        "evidence": {
+          "audit_sha256": "584f0aed6ccd9fe47a010f80b55c3316324eac5f31cd6bcc883e5120020055b6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6dd6ade38548c87cc9c7b8d559e2e700293b77a65dd4e8e824f54ef2ff6163ca"
+        },
+        "nonvacuity": "Every finite forest quotient has a class represented by the forest of isolated roots, giving positive counts at all required sizes. The ordered index domain contains distinct pairs.",
+        "preparer": "site-publication-be7c6579c3e5676ec587b3552c1f19ce0e8a3bea",
+        "reviewer": "site-review-vBHrkT3v6UE_vh3n8BgNkiBBF8SliX8XWguwCxKG1sI",
+        "source_sha256": "efb9c8f144b329b13449766534233f1edee1455fc540072ee8ff0c1e6fd3c8eb",
+        "target_digest": "5a4161ec8a872438cbee2bea20b47f4edce66a67ac16907529b0c59b3be460c3"
+      },
       "source": {
         "authors": [
           "Yunhyung Cho",
@@ -37,7 +61,7 @@
         "revision": "be7c6579c3e5676ec587b3552c1f19ce0e8a3bea",
         "sha256": "efb9c8f144b329b13449766534233f1edee1455fc540072ee8ff0c1e6fd3c8eb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5a4161ec8a872438cbee2bea20b47f4edce66a67ac16907529b0c59b3be460c3"
     }
   }
