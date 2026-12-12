@@ -9,5 +9,36 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-163442-BA98-SignedRootedForestRatiosAreNondecreasing",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is the sequence $\\left(f_n/f_{n-1}\\right)_{n\\ge 2}$ nondecreasing? Equivalently, does\n$$\n\\frac{f_n}{f_{n-1}}\\le \\frac{f_m}{f_{m-1}}\n$$\nhold for all integers $2\\le n\\le m$?",
+          "title": "Are signed rooted forest count ratios globally nondecreasing?",
+          "value": "The question asks whether the growth ratios of the signed rooted forest counts are ordered from the first ratio onward. By the source bijection, these counts also enumerate rooted triangular cacti."
+        },
+        "zh": {
+          "statement": "序列 $\\left(f_n/f_{n-1}\\right)_{n\\ge 2}$ 是否单调不减？等价地，对任意整数 $2\\le n\\le m$，是否都有\n$$\n\\frac{f_n}{f_{n-1}}\\le \\frac{f_m}{f_{m-1}}\\,?\n$$",
+          "title": "有符号有根森林的计数比值是否全局单调不减？",
+          "value": "问题考察有符号有根森林计数的增长比值是否从起始项起就单调。由原文的双射，这些计数也枚举有根三角仙人掌图。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yunhyung Cho",
+          "Eunjeong Lee",
+          "Mikiya Masuda",
+          "Seonjeong Park"
+        ],
+        "locator": "First arXiv version, page seven, Question Four point Five, forest ratio monotonicity from the first ratio.",
+        "path": "README.md",
+        "prior_credit": "Cho, Lee, Masuda and Park pose the question and give initial counts. Kim and Park prove eventual strict increase for the forest ratios and give the upper bound for all indices. The fixed Trureturing refutation concerns the connected tree ratios.",
+        "revision": "be7c6579c3e5676ec587b3552c1f19ce0e8a3bea",
+        "sha256": "efb9c8f144b329b13449766534233f1edee1455fc540072ee8ff0c1e6fd3c8eb"
+      },
+      "state": "preparing",
+      "target_digest": "5a4161ec8a872438cbee2bea20b47f4edce66a67ac16907529b0c59b3be460c3"
+    }
+  }
 }
